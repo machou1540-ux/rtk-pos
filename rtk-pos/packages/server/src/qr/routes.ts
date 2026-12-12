@@ -25,7 +25,7 @@ function paramId(request: { params: unknown }, key: string): string {
  * - POST /tables/:tableId/qr        génère/récupère le QR d'une table (manager)
  * - GET  /t/:url_token              route client PWA : menu d'une table (public, pas d'auth)
  */
-export function qrRoutes(app: FastifyInstance) {
+export async function qrRoutes(app: FastifyInstance) {
   // --------------------------------------------------------------------------
   // Génération / récupération du QR code d'une table
   // --------------------------------------------------------------------------

@@ -4,7 +4,7 @@ import { signToken } from './jwt';
 import { hashPin, verifyPin } from './pin';
 import { tenantContext, requireRole } from './middleware';
 
-export function authRoutes(app: FastifyInstance) {
+export async function authRoutes(app: FastifyInstance) {
   // POST /auth/register — crée un tenant + un utilisateur manager
   app.post('/auth/register', async (request, reply) => {
     const { email, pin, tenantName } = request.body as {

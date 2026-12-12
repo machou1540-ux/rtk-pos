@@ -73,7 +73,7 @@ function paramId(request: { params: unknown }, key: string): string {
 // Routes
 // ---------------------------------------------------------------------------
 
-export function menuRoutes(app: FastifyInstance) {
+export async function menuRoutes(app: FastifyInstance) {
   // =========================================================================
   // Catégories de menu (manager)
   // =========================================================================

@@ -1,6 +1,6 @@
 import { t, setLang, getLang, formatPrice } from '../i18n';
 
-const APP_ROOT = 'http://localhost:3333';
+const APP_ROOT = 'http://192.168.100.9:3333';
 
 interface ModifierOption {
   id: string;
