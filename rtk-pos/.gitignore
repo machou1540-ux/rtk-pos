@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+*.sqlite
+*.sqlite3
+.env
+.env.local
+.drizzle
+drizzle
+.pnpm
+*.log
+.DS_Store

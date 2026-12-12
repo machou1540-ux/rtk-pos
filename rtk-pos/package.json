@@ -1,0 +1,31 @@
+{
+  "name": "rtk-pos",
+  "private": true,
+  "version": "0.1.0",
+  "description": "RTK — restaurant point of sale, offline-first, multi-tenant (V1)",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run --workspace @rtk/server dev\" \"npm run --workspace @rtk/client dev\"",
+    "build": "npm run --workspaces build",
+    "test": "npm run --workspaces test",
+    "typecheck": "tsc --noEmit -p packages/server/tsconfig.json && tsc --noEmit -p packages/client/tsconfig.json",
+    "db:generate": "npm run --workspace @rtk/server db:generate",
+    "db:migrate": "npm run --workspace @rtk/server db:migrate",
+    "lint": "eslint .",
+    "format": "prettier --check ."
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "bcrypt": "^6.0.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
